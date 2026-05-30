@@ -1,0 +1,19 @@
+# Archivos temporales
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Backups
+*.backup
+*.bak
+*.old
+
+# Archivos sensibles
+*.local
+.secrets
+.env
+
+# Cachés
+*.cache
+*.log

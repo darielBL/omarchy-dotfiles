@@ -1,0 +1,1 @@
+/home/darielbl/.config/omarchy/current/theme/neovim.lua
