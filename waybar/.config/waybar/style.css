@@ -1,7 +1,7 @@
 @import "../omarchy/current/theme/waybar.css";
 
 * {
-  background-color: @background;
+  background-color: transparent;
   color: @foreground;
 
   border: none;
@@ -12,14 +12,26 @@
 }
 
 .modules-left {
-  margin-left: 8px;
+  background-color: @background;
+  padding: 5px 10px;
+  border-radius: 0 0 5px 5px;
 }
 
 .modules-right {
-  margin-right: 8px;
+  background-color: @background;
+  padding: 5px 10px;
+  border-radius: 0 0 5px 5px;
+
+}
+.modules-center{
+  background-color: @background;
+  padding: 5px 10px;
+  border-radius: 0 0 5px 5px;
+
 }
 
 #workspaces button {
+  
   all: initial;
   padding: 0 6px;
   margin: 0 1.5px;
