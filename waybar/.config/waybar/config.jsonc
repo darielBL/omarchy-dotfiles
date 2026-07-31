@@ -4,7 +4,7 @@
   "position": "top",
   "spacing": 0,
   "height": 26,
-  "modules-left": ["hyprland/workspaces"],
+  "modules-left": ["custom/language","hyprland/workspaces" ],
   "modules-center": ["clock", "custom/weather", "custom/update", "custom/voxtype", "custom/screenrecording-indicator", "custom/idle-indicator", "custom/notification-silencing-indicator"],
   "modules-right": [
     "group/tray-expander",
@@ -179,10 +179,10 @@
    "icon-size": 12,
     "spacing": 17
   },
-  "hyprland/language": {
-    "format": "{short}",
-    "format-us": "EN",
-    "format-es": "ES",
-    "on-click": "hyprctl switchxkblayout all next"
-  }
+  "custom/language": {
+    "exec": "~/.config/waybar/scripts/language.sh",
+    "interval": 1,
+    "format": "{}",
+    "on-click": "hyprctl switchxkblayout at-translated-set-2-keyboard next"
+}
 }
